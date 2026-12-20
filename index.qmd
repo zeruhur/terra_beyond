@@ -1,6 +1,7 @@
 ---
 pagetitle: "Terra Beyond"
 description: "A rules-light sci-fi roleplaying anthology across three cosmic ages"
+image: assets/social/terra.jpg
 page-layout: full
 format:
   html:
@@ -20,7 +21,7 @@ format-links: false
     <article class="tb-era tb-sol">
       <div class="tb-label">01 &nbsp; / &nbsp; 1957–2090</div>
       <h3><a href="docs/sol-beyond-earth.html"><svg class="logo" role="img" aria-label="Sol: Beyond Earth" viewBox="0 0 621 271" preserveAspectRatio="xMinYMid meet" xmlns="http://www.w3.org/2000/svg"><title>Sol: Beyond Earth</title><defs><mask id="mark0" maskUnits="userSpaceOnUse" x="0" y="0" width="621" height="271" style="mask-type:luminance"><image width="621" height="271" href="assets/anthology/sol.png"/></mask></defs><rect width="100%" height="100%" fill="currentColor"/><rect width="100%" height="100%" fill="var(--paper)" mask="url(#mark0)"/></svg><img class="art" alt="Orbital habitats and spacecraft" src="assets/anthology/sol.jpg"></a></h3>
-      <strong>The Age of Settlement</strong><small>Inspired by NASA’s space settlement art of the 1970s</small><p>Look up from a park inside an O’Neill cylinder and you can see the neighbourhood across the sky. Welcome to New Shanghai, home to ten thousand people and built from lunar rock. This is the future the 1970s promised. Your crew gets to build it.</p>
+      <strong>The Age of Settlement</strong><small>Inspired by NASA’s space settlement art of the 1970s</small><p>Look up from a park inside an O’Neill cylinder and you can see the neighborhood across the sky. Welcome to New Shanghai, home to ten thousand people and built from lunar rock. This is the future the 1970s promised. Your crew gets to build it.</p>
       <a class="tb-open" href="docs/sol-beyond-earth.html">Play Sol <span aria-hidden="true">→</span></a>
       <div class="tb-links">
         <a href="docs/sol-beyond-earth.html#characters">Characters</a>

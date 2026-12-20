@@ -16,3 +16,99 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 });
 </script>
+
+<script>
+(() => {
+  const page = location.pathname.split('/').pop().replace(/\.html$/, '');
+  const main = document.querySelector('main');
+  if (!main) return;
+
+  const books = [
+    ['sol-beyond-earth','Sol','1957–2090',['characters','starships','the-setting']],
+    ['frontier-beyond-sol','Frontier','2090–2400',['characters','interstellar-travel','landmark-starships']],
+    ['orion-beyond-the-frontier','Orion','2400–4000',['major-stellar-polities','living-the-frontier','alien-life']]
+  ];
+  const art = [
+    [2,3,4], [3,2,1], [5,2,4]
+  ];
+  const captions = [
+    ['Building the rim · NASA AC75-1886','The harvest in orbit · NASA AC78-0330-4','A pair of cylinders · NASA AC75-1085'],
+    ['Before the airlock opens','The first watch','In low orbit'],
+    ['The assembly','Between departures','Beyond the settlement']
+  ];
+  function plate(i, j) {
+    const [slug, name] = books[i];
+    const fig = document.createElement('figure');
+    fig.className = 'tb-plate';
+    fig.innerHTML = '<a href="gallery.html#' + slug + '"><img loading="lazy" src="../assets/gallery/' +
+      name.toLowerCase() + '-' + art[i][j] + '.webp" alt="' + captions[i][j] +
+      '"></a><figcaption>' + captions[i][j] + ' · <a href="gallery.html#' + slug + '">Gallery</a></figcaption>';
+    return fig;
+  }
+  const i = books.findIndex(b => b[0] === page);
+  if (i !== -1) {
+    const [slug, name, dates, sections] = books[i];
+    main.classList.add('tb-book', 'book-' + name.toLowerCase());
+    const links = document.createElement('nav');
+    links.className = 'tb-tools';
+    links.setAttribute('aria-label', name + ' resources');
+    links.innerHTML = '<b>' + dates + '</b><a href="#characters">Characters</a><a href="#how-to-play">Rules</a>' +
+      '<a href="#mission-generator">Missions</a><a href="maps.html#' + slug + '">Maps</a>' +
+      '<a href="gallery.html#' + slug + '">Gallery</a>' +
+      (i < 2 ? '<a href="https://zeruhur.itch.io/' + slug + '">Edition on itch.io ↗</a>' : '');
+    (main.querySelector('#title-block-header') || main.firstElementChild).after(links);
+    sections.forEach((id,j) => {
+      const section = document.getElementById(id);
+      if (section) section.before(plate(i,j));
+    });
+  }
+
+  if (page === 'terra_beyond_timeline') {
+    main.classList.add('tb-history');
+    const eras = [...main.querySelectorAll('section.level2')];
+    const controls = document.createElement('nav');
+    controls.className = 'tb-tools';
+    controls.setAttribute('aria-label','Chronology');
+    const select = document.createElement('select');
+    select.setAttribute('aria-label','Jump to a century');
+    select.add(new Option('Jump to a century…',''));
+    const seen = new Set();
+    eras.slice(0,3).forEach((era,k) => {
+      const [slug, name, dates] = books[k];
+      const a = document.createElement('a');
+      a.href = '#' + era.id;
+      a.textContent = name;
+      controls.append(a);
+      const intro = document.createElement('div');
+      intro.className = 'tb-era-intro';
+      intro.append(plate(k, k === 2 ? 0 : 2));
+      const link = document.createElement('a');
+      link.href = slug + '.html';
+      link.textContent = dates + ' / Play ' + name + ' →';
+      intro.append(link);
+      era.querySelector('h2').after(intro);
+      era.querySelectorAll('li').forEach(li => {
+        const match = li.textContent.trim().match(/^(\d{4})/);
+        if (!match) return;
+        const year = Number(match[1]);
+        li.classList.add('tb-event');
+        if ([1957,1972,2024,2090,2130,2285,2400,2628,4000].includes(year)) li.classList.add('tb-turn');
+        li.id = 'era-' + k + '-' + year + '-' + Array.from(li.parentElement.children).indexOf(li);
+        const century = 100 * Math.floor(year/100);
+        if (!seen.has(century)) {
+          seen.add(century);
+          select.add(new Option(century === 4000 ? '4000' : century + 's',li.id));
+        }
+      });
+    });
+    controls.append(select);
+    if (eras[0]) eras[0].before(controls);
+    select.onchange = () => {
+      if (select.value) location.hash = select.value;
+      select.selectedIndex = 0;
+    };
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.classList.contains('tb-event')) target.scrollIntoView();
+  }
+})();
+</script>

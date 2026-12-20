@@ -6,7 +6,9 @@ version: 1.0
 lang: en
 cover-logo: assets/icon.svg
 format:
-  html: {}
+  html:
+    image: ../assets/social/orion.jpg
+    description: "Cross the Orion Arm among rival polities, uploaded minds and the ruins of the Precursors."
   typst:
     toc: true
     toc-depth: 2

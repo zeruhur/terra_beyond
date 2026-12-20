@@ -6,7 +6,9 @@ version: 1.0
 lang: en
 cover-logo: assets/icon.svg
 format:
-  html: {}
+  html:
+    image: ../assets/social/sol.jpg
+    description: "Build a home in orbit in the future imagined by NASA artists of the 1970s."
   typst:
     toc: true
     toc-depth: 2
