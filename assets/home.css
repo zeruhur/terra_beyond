@@ -1,0 +1,55 @@
+/* Quarto controls the theme. Only the title masks inherit the ink colour. */
+.tb {
+  --paper: var(--bs-body-bg, #fff);
+  color: #191919;
+  font: 17px/1.48 Arial, sans-serif;
+  max-width: 1170px;
+  margin: 0 auto;
+}
+body.quarto-dark .tb {
+  color: #f5f5f3;
+  --paper: var(--bs-body-bg, #222);
+}
+.tb a { color: inherit; text-underline-offset: 4px; }
+.tb a:hover { text-decoration: underline; }
+.tb header, .tb-index, .tb-links, .tb-open, .tb-label {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  flex-wrap: wrap;
+}
+.tb header, .tb-index, .tb-open { justify-content: space-between; }
+.tb header { border-top: 6px solid; padding: 3vw 0; }
+.tb h1, .tb h2, .tb h3 {
+  color: inherit;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  border: 0;
+  padding: 0;
+}
+.tb h1 { font-size: clamp(2rem,6.6vw,6rem); line-height: 1; letter-spacing: -.07em; margin: 0; }
+.tb header div { max-width: 32ch; font: italic 1.35rem/1.3 Georgia, serif; }
+.tb-index { border-top: 1px solid; }
+.tb h2 { font-size: 1.35rem; letter-spacing: -.04em; margin: .83em 0; }
+.tb-grid, .tb-end { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 3vw; }
+.tb-era, .tb-end { border-top: 5px solid; padding-top: 1rem; }
+.tb-era { display: flex; flex-direction: column; }
+.tb-label, .tb-links { font: bold .87rem/1.6 monospace; }
+.tb-links { margin: 1rem 0; }
+.tb h3 { margin: 1.5rem 0; }
+.tb h3 a, .tb img, .tb .logo { display: block; width: 100%; }
+.tb .logo { height: clamp(72px,8vw,112px); }
+.tb .art { aspect-ratio: .73; object-fit: cover; margin: 1.5rem 0 0; }
+.tb-era strong { font-size: 1.23rem; }
+.tb-era small { margin-top: .25em; font-size: .84em; }
+.tb p { margin: 1em 0; }
+.tb-open { border-block: 1px solid; margin-top: auto; text-decoration: none; padding: .55rem 0; font-weight: bold; }
+.tb-open:hover { background: #8883; }
+.tb-end { margin: 3rem 0; grid-template-columns: 1fr 1fr; }
+.tb-frontier p, .tb-orion p { font: 1.15rem/1.42 Georgia, serif; }
+@media (max-width: 780px) {
+  .tb-grid, .tb-end { grid-template-columns: minmax(0,1fr); gap: 2rem; }
+  .tb header { padding: 2rem 0; }
+  .tb h1 { font-size: 11vw; }
+  .tb-era { width: 100%; max-width: 470px; min-width: 0; margin: auto; }
+}
