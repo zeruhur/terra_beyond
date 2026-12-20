@@ -6,7 +6,9 @@ version: 1.0
 lang: en
 cover-logo: assets/icon.svg
 format:
-  html: {}
+  html:
+    image: ../assets/social/frontier.jpg
+    description: "Follow the ships and crews connecting Sol to independent frontier societies."
   typst:
     toc: true
     toc-depth: 2

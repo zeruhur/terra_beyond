@@ -74,5 +74,5 @@ quarto render
 
 - Rules and settings © 2023-2026 Roberto Bisceglie.
 - Powered by the **24XX SRD** by Jason Tocci, licensed under CC BY 4.0.
-- Cover and internal illustrations are released in the public domain by NASA.
+- Sol uses NASA concept art. Frontier and Orion use AI-generated artwork (DALL·E and ChatGPT respectively). Individual NASA references appear in the gallery.
 - This work is licensed under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**.

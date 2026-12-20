@@ -1,33 +1,48 @@
 ---
 title: "About Terra Beyond"
+description: "Three ways of imagining the future, connected by two thousand years of play."
 format-links: false
 ---
 
-**Terra Beyond** is an anthology of rules-light sci-fi roleplaying games and setting guides, written and designed by Roberto Bisceglie. The project spans three major cosmic eras of human history, taking players from the first industrial steps in the Solar System to an advanced, fragmented galaxy of transhumanists, psionics, and ancient alien superpowers.
+A survey crew lands on Nova Terra in 2285. At 0.98 g, the gravity feels familiar. The air is close enough to Earth's that everyone wants to see the figures twice.
 
-## The Anthology
+Three centuries later, a crew arrives at the same world with a passenger who has no lungs. The question at the port is whether an uploaded mind can travel as a citizen.
 
-### Ⅰ. Sol: Beyond Earth
-**The Age of Settlement (1957–2090)**  
-Inspired by NASA's 1970s retrofuturism, this era focuses on hard engineering, a continuous space race, and industrial optimism. Humanity establishes a permanent presence on the Moon, colonizes Mars, mines the asteroid belt, and begins to navigate the political and economic tensions between Earth and the outer colonies.
+**Terra Beyond** is a collection of three tabletop roleplaying games by Roberto Bisceglie. Each stands on its own. Together they let you return to a place long after the people who first mapped it are gone.
 
-### Ⅱ. Frontier: Beyond Sol
-**The Age of Expansion (2090–2400)**  
-Inspired by the Terran Trade Authority, this era highlights gritty logistics, stargate travel, and commerce shaping interstellar politics. With stable stargate portals connecting Sol to Alpha Centauri, Sirius, and Tau Ceti, players navigate smuggling, gate tolls, corporate interests, and the emerging unique cultures of the frontier.
+## Three futures, one history
 
-### Ⅲ. Orion: Beyond the Frontier
-**The Age of Orion (2400–4000)**  
-Inspired by classic Alliance/Union sci-fi, this era features deeply fragmented polities, political intrigue, and advanced technologies. Players experience transhumanist mind-uploading, psionic *Resonants*, ancient Precursor ruin explorations, and contact with powerful alien empires like the Zynthari.
+### [Sol: Beyond Earth](sol-beyond-earth.html)
 
----
+Look closely at the space settlements in NASA’s paintings of the 1970s. Someone has left room for trees. Someone else has worked out how to get sunlight to them.
 
-## The Game Engine: 24XX
+*Sol* takes that optimism seriously. The space race keeps going after Apollo. Engineers, pilots and construction crews turn the Moon into a neighbour and an orbital cylinder into a hometown. What would it take to build a place where children could grow up under a sky made by their grandparents?
 
-Each game in this anthology utilizes the **24XX engine**, a rules-light tabletop RPG system designed by Jason Tocci. 
+### [Frontier: Beyond Sol](frontier-beyond-sol.html)
 
-* **Minimalist Rules:** Focuses on story and action rather than complex mathematics. Rules and character creation fit on a single page or two.
-* **Step-Die Mechanic:** Characters use polyhedral dice (d6, d8, d10, etc.) based on their skills. Roll a 5 or better for a full success, 3-4 for a success with a complication, and 1-2 for a setback or disaster.
-* **Built-in Generators:** The modules contain comprehensive random tables for characters, gear, ships, hazards, missions, and "sparks" to inspire instant play for groups or solo players.
+An entry in Stewart Cowley’s *Terran Trade Authority* books can make a spacecraft feel like an old acquaintance. It has a builder, a service record and a reason for looking the way it does.
+
+In *Frontier*, ships acquire histories like that in play. A survey vessel charts a passage. A freighter makes it a regular run. Soon people at the far end have their own shipyards, their own assemblies and strong opinions about who should collect the tolls.
+
+### [Orion: Beyond the Frontier](orion-beyond-the-frontier.html)
+
+In the tradition of C. J. Cherryh’s *Alliance–Union*, a ship carries loyalties across borders. Its crew might answer to a station, a family or a government several jumps away.
+
+By the year 4000, humanity has become a multitude of civilizations. Minds can outlive bodies. The ruins of the Precursors put even that long human history in perspective. A crew crossing the Orion Arm must decide which obligations still hold when the people on either side of a gate disagree about who counts as a person.
+
+## Playing across centuries
+
+Try a second session in another era. Keep one name from the first session on the table. It might belong to a ship, a settlement or the person who signed a treaty. Find the next turning point in the [timeline](terra_beyond_timeline.html), then ask who still uses that name and what it means to them.
+
+Nova Terra forms its first assembly in 2393. In 2628 it grants full citizenship to uploaded minds. You could play the delegates who wrote its first charter, then put a copy of that document into the hands of the crew at the port.
+
+[Explore the maps](maps.html) · [Browse the illustrations](gallery.html)
+
+## At the table with 24XX
+
+All three games use Jason Tocci’s **24XX**. Choose a crew, give them a job and agree on the risk before anyone rolls. A result of 5 or more is a success, 3–4 brings a setback and 1–2 spells disaster.
+
+Each book includes its own tables for missions, equipment and encounters. Start with a job in [Sol](sol-beyond-earth.html#mission-generator), [Frontier](frontier-beyond-sol.html#mission-generator) or [Orion](orion-beyond-the-frontier.html#mission-generator).
 
 ---
 
@@ -35,11 +50,6 @@ Each game in this anthology utilizes the **24XX engine**, a rules-light tabletop
 
 * **Game Design & Setting:** © 2023-2026 Roberto Bisceglie.
 * **System Engine:** Powered by the [24XX SRD](https://jasontocci.itch.io/24xx) by Jason Tocci, licensed under [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
-* **Illustrations:** Cover and internal illustrations are released in the public domain by NASA.
+* **Illustrations:** *Sol: Beyond Earth* features NASA concept art. The illustrations in *Frontier: Beyond Sol* and *Orion: Beyond the Frontier* were generated with DALL·E and ChatGPT respectively. [Explore the gallery](gallery.html).
 * **License:** This work is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
 
----
-
-## Site Technology
-
-This website is built with [Quarto](https://quarto.org/), a multi-format scientific and technical publishing system. Every document compiles dynamically from a single markdown source into a responsive web page, a print-ready PDF (via [Typst](https://typst.app/)), EPUB, Word (.docx), and OpenDocument (.odt).

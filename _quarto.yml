@@ -1,6 +1,13 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - "assets/anthology/*"
+    - "assets/gallery/*"
+    - "assets/social/*"
+    - "docs/assets/*map.svg"
+    - "frontier_beyond_sol/stellar_map.svg"
+    - "orion_beyond_the_frontier/orion_map_bw.svg"
   render:
     - index.qmd
     - "docs/**/*.md"
@@ -13,18 +20,25 @@ website:
   repo-url: "https://github.com/zeruhur/terra_beyond"
   repo-actions: [issue]
 
+  image: assets/social/terra.jpg
+  open-graph: true
+  twitter-card:
+    card-style: summary_large_image
+
   navbar:
     left:
-      - text: "Home"
-        href: index.html
+      - text: "Games"
+        menu:
+          - text: "Sol: Beyond Earth"
+            href: docs/sol-beyond-earth.html
+          - text: "Frontier: Beyond Sol"
+            href: docs/frontier-beyond-sol.html
+          - text: "Orion: Beyond the Frontier"
+            href: docs/orion-beyond-the-frontier.html
+      - text: "Gallery"
+        href: docs/gallery.html
       - text: "Maps"
         href: docs/maps.html
-      - text: "Sol: Beyond Earth"
-        href: docs/sol-beyond-earth.html
-      - text: "Frontier: Beyond Sol"
-        href: docs/frontier-beyond-sol.html
-      - text: "Orion: Beyond the Frontier"
-        href: docs/orion-beyond-the-frontier.html
       - text: "Timeline"
         href: docs/terra_beyond_timeline.html
       - text: "Calendar"
@@ -52,6 +66,7 @@ format:
     theme:
       light: [materia, assets/custom.scss]
       dark:  [darkly, assets/custom.scss]
+    css: assets/reading.css
     toc: true
     toc-depth: 3
     include-in-header: assets/fonts.html
@@ -60,6 +75,7 @@ format:
       - format: typst
         text: PDF
         icon: file-pdf
+      - docx
       - odt
       - epub
       - gfm

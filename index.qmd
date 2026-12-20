@@ -1,103 +1,68 @@
 ---
 pagetitle: "Terra Beyond"
 description: "A rules-light sci-fi roleplaying anthology across three cosmic ages"
+image: assets/social/terra.jpg
 page-layout: full
 format:
   html:
     toc: false
+    css: assets/home.css
 format-links: false
 ---
 
-::: {.text-center .py-5}
-![](docs/assets/icon.svg){width="140px" fig-alt="Terra Beyond Logo" fig-align="center" style="margin-bottom: 2rem; filter: drop-shadow(0 0 15px rgba(var(--bs-primary-rgb), 0.3));"}
-
-# [TERRA BEYOND]{style="color: var(--bs-primary); font-family: 'Nasalization Rg', sans-serif; font-weight: 900; font-size: 3.5rem; letter-spacing: 4px;"}
-
-### [A rules-light sci-fi roleplaying anthology across three cosmic ages]{style="font-family: 'Nasalization Rg', sans-serif; font-weight: 600; color: var(--bs-secondary);"}
-:::
-
-::: {.container .my-4}
-
-::: {.row .g-4}
-
-::: {.col-12 .col-md-4}
-::: {.card .h-100 .shadow-sm .border-light}
-::: {.card-body .d-flex .flex-column}
-### [Ⅰ]{style="font-size: 2.5rem; font-weight: 900; color: var(--bs-primary); line-height: 1;"}
-#### Sol: Beyond Earth
-**The Age of Settlement (1957–2090)**
-
-*Inspiration:* NASA 1970s retrofuturism — hard engineering, continuous space race, industrial optimism.
-
-Humanity's first steps out of Earth. Mine Helium-3 on the Moon, build O'Neill cylinders, establish fragile footholds on Mars, and navigate the initial tensions of interplanetary settlement.
-
-::: {.mt-auto .pt-3}
-[Read Online](docs/sol-beyond-earth.html){.btn .btn-primary .w-100}
-:::
-:::
-:::
-:::
-
-::: {.col-12 .col-md-4}
-::: {.card .h-100 .shadow-sm .border-light}
-::: {.card-body .d-flex .flex-column}
-### [Ⅱ]{style="font-size: 2.5rem; font-weight: 900; color: var(--bs-primary); line-height: 1;"}
-#### Frontier: Beyond Sol
-**The Age of Expansion (2090–2400)**
-
-*Inspiration:* Terran Trade Authority — gritty logistics, stargate portals, commerce shaping politics.
-
-Humanity spreads to nearby star systems (Alpha Centauri, Sirius, Tau Ceti). Police the borders, smuggle past corporate gate-tolls, and choose sides as outer settlements clash with the Sol Union core.
-
-::: {.mt-auto .pt-3}
-[Read Online](docs/frontier-beyond-sol.html){.btn .btn-primary .w-100}
-:::
-:::
-:::
-:::
-
-::: {.col-12 .col-md-4}
-::: {.card .h-100 .shadow-sm .border-light}
-::: {.card-body .d-flex .flex-column}
-### [Ⅲ]{style="font-size: 2.5rem; font-weight: 900; color: var(--bs-primary); line-height: 1;"}
-#### Orion: Beyond the Frontier
-**The Age of Orion (2400–4000)**
-
-*Inspiration:* Alliance/Union — fragmented polities, political intrigue, transhumanism, psionics.
-
-God-like technologies in a highly fragmented galaxy. Experience transhumanist mind-uploading, guide psionic *Resonants*, explore ancient Precursor ruins, and deal with enigmatic alien superpowers like the Zynthari.
-
-::: {.mt-auto .pt-3}
-[Read Online](docs/orion-beyond-the-frontier.html){.btn .btn-primary .w-100}
-:::
-:::
-:::
-:::
-
-:::
-
-::: {.row .mt-5}
-::: {.col-12}
-::: {.card .bg-light .p-4 .border-0 .shadow-sm}
-### ⏳ Chronology of the Cosmos
-
-To see how these eras connect, explore the **Terra Beyond Timeline**. From the launch of Sputnik 1 in 1957 to the post-scarcity civilizations of 4000 AD, follow the rise and fall of stellar polities, major scientific breakthroughs, and historic events.
-
-[Explore the Timeline](docs/terra_beyond_timeline.html){.btn .btn-outline-dark .mt-2}
-:::
-:::
-:::
-
-::: {.row .mt-5}
-::: {.col-12}
-### Powered by the 24XX Engine
-
-Each game in the *Terra Beyond* anthology is built on Jason Tocci's minimalist **24XX SRD**. 
-
-* **Rules-Light & Fast:** Focused on dramatic fiction over complex mechanics. Character creation takes less than two minutes.
-* **Step-Die Mechanic:** Roll a single polyhedral die (d6, d8, d10, etc.) based on your character's skills. Standard results determine success, complications, or disaster.
-* **Adventure-Ready:** Packed with built-in random tables for missions, characters, gear, encounters, and world-building sparks to support instant Referee prep or Solo play.
-:::
-:::
-
-:::
+```{=html}
+<div class="tb">
+  <header><h1>TERRA BEYOND</h1><div>In 1957, Sputnik starts a space race that never ends.</div></header><p>Three tabletop RPGs by Roberto Bisceglie &nbsp; / &nbsp; Powered by 24XX</p>
+  <div class="tb-index" id="games">
+    <h2>Choose your era</h2>
+    <a href="docs/terra_beyond_timeline.html">Full timeline ↗</a>
+  </div>
+  <div class="tb-grid">
+    <article class="tb-era tb-sol">
+      <div class="tb-label">01 &nbsp; / &nbsp; 1957–2090</div>
+      <h3><a href="docs/sol-beyond-earth.html"><svg class="logo" role="img" aria-label="Sol: Beyond Earth" viewBox="0 0 621 271" preserveAspectRatio="xMinYMid meet" xmlns="http://www.w3.org/2000/svg"><title>Sol: Beyond Earth</title><defs><mask id="mark0" maskUnits="userSpaceOnUse" x="0" y="0" width="621" height="271" style="mask-type:luminance"><image width="621" height="271" href="assets/anthology/sol.png"/></mask></defs><rect width="100%" height="100%" fill="currentColor"/><rect width="100%" height="100%" fill="var(--paper)" mask="url(#mark0)"/></svg><img class="art" alt="Orbital habitats and spacecraft" src="assets/anthology/sol.jpg"></a></h3>
+      <strong>The Age of Settlement</strong><small>Inspired by NASA’s space settlement art of the 1970s</small><p>Look up from a park inside an O’Neill cylinder and you can see the neighborhood across the sky. Welcome to New Shanghai, home to ten thousand people and built from lunar rock. This is the future the 1970s promised. Your crew gets to build it.</p>
+      <a class="tb-open" href="docs/sol-beyond-earth.html">Play Sol <span aria-hidden="true">→</span></a>
+      <div class="tb-links">
+        <a href="docs/sol-beyond-earth.html#characters">Characters</a>
+        <a href="docs/sol-beyond-earth.html#mission-generator">Missions</a>
+        <a href="docs/maps.html#sol-beyond-earth">Map</a>
+      </div>
+    </article>
+    <article class="tb-era tb-frontier">
+      <div class="tb-label">02 &nbsp; / &nbsp; 2090–2400</div>
+      <h3><a href="docs/frontier-beyond-sol.html"><svg class="logo" role="img" aria-label="Frontier: Beyond Sol" viewBox="0 0 815 264" preserveAspectRatio="xMinYMid meet" xmlns="http://www.w3.org/2000/svg"><title>Frontier: Beyond Sol</title><defs><mask id="mark1" maskUnits="userSpaceOnUse" x="0" y="0" width="815" height="264" style="mask-type:luminance"><image width="815" height="264" href="assets/anthology/frontier.png"/></mask></defs><rect width="100%" height="100%" fill="currentColor"/><rect width="100%" height="100%" fill="var(--paper)" mask="url(#mark1)"/></svg><img class="art" alt="A spacesuited crew beneath a giant planet" src="assets/anthology/frontier.jpg"></a></h3>
+      <strong>The Age of Expansion</strong><small>Inspired by Stewart Cowley’s <cite>Terran Trade Authority</cite></small><p>Every starship has a history. A survey ship charts a new system. Freighters follow, and soon a settlement has a shipyard of its own. By the time your crew returns, the people who built it want a say in who controls the gate back to Sol.</p>
+      <a class="tb-open" href="docs/frontier-beyond-sol.html">Play Frontier <span aria-hidden="true">→</span></a>
+      <div class="tb-links">
+        <a href="docs/frontier-beyond-sol.html#characters">Characters</a>
+        <a href="docs/frontier-beyond-sol.html#mission-generator">Missions</a>
+        <a href="docs/maps.html#frontier-beyond-sol">Map</a>
+      </div>
+    </article>
+    <article class="tb-era tb-orion">
+      <div class="tb-label">03 &nbsp; / &nbsp; 2400–4000</div>
+      <h3><a href="docs/orion-beyond-the-frontier.html"><svg class="logo" role="img" aria-label="Orion: Beyond the Frontier" viewBox="0 0 840 278" preserveAspectRatio="xMinYMid meet" xmlns="http://www.w3.org/2000/svg"><title>Orion: Beyond the Frontier</title><defs><mask id="mark2" maskUnits="userSpaceOnUse" x="0" y="0" width="840" height="278" style="mask-type:luminance"><image width="840" height="278" href="assets/anthology/orion.png"/></mask></defs><rect width="100%" height="100%" fill="currentColor"/><rect width="100%" height="100%" fill="var(--paper)" mask="url(#mark2)"/></svg><img class="art" alt="A ship docked in an orbital yard" src="assets/anthology/orion.jpg"></a></h3>
+      <strong>The Age of Orion</strong><small>Inspired by C. J. Cherryh’s <cite>Alliance–Union</cite></small><p>Nova Terra was the first to grant citizenship to uploaded minds. Centuries later, the civilizations of the Orion Arm still disagree about what it means to be human. Your ship carries an uploaded envoy to a station that refuses to recognize her as a person. Who will negotiate the treaty?</p>
+      <a class="tb-open" href="docs/orion-beyond-the-frontier.html">Play Orion <span aria-hidden="true">→</span></a>
+      <div class="tb-links">
+        <a href="docs/orion-beyond-the-frontier.html#characters">Characters</a>
+        <a href="docs/orion-beyond-the-frontier.html#mission-generator">Missions</a>
+        <a href="docs/maps.html#orion-beyond-the-frontier">Map</a>
+      </div>
+    </article>
+  </div>
+  <div class="tb-end">
+    <div>
+      <h2>First session?</h2>
+      <p>Pick an era and make a crew. Roll a job on that era’s mission tables and decide why your crew takes it. When someone takes a risk, agree on what could go wrong before rolling.</p>
+      <div class="tb-links"><a href="docs/sol-beyond-earth.html#how-to-play">Sol rules</a> <a href="docs/frontier-beyond-sol.html#how-to-play">Frontier rules</a> <a href="docs/orion-beyond-the-frontier.html#how-to-play">Orion rules</a></div>
+    </div>
+    <div>
+      <h2>At the table</h2>
+      <p>Trace a route from Luna to the outer planets, check who controls the gates or date a ship’s log in Sol Union time.</p>
+      <div class="tb-links"><a href="docs/gallery.html">Gallery</a> <a href="docs/maps.html">Four maps</a> <a href="docs/sol_union_calendar.html">Union calendar</a> <a href="docs/about.html">About &amp; credits</a></div>
+    </div>
+  </div>
+</div>
+```

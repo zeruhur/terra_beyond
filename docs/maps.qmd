@@ -1,36 +1,97 @@
 ---
 title: "Maps"
+description: "Four maps of human settlement, from Earth orbit to the Orion Arm."
 format-links: false
 ---
 
-The maps below are schematic play aids for the three eras of **Terra Beyond**. They are designed for orientation at the table rather than exact astrophysical scale.
+Follow the routes outward from Earth. Each map shows connections and places to play at a different scale. Distances are schematic.
 
-## Sol: Beyond Earth
+[Terra–Luna](#terra-luna) · [Solar System](#solar-system) · [Sol Union](#sol-union) · [Orion Arm](#orion-arm)
 
-### Sol System, 2090
+## Sol: Beyond Earth {#sol-beyond-earth}
 
-![Sol System map, 2090](assets/sol-system-map.svg)
+### 01 / Terra–Luna, 2090 {#terra-luna}
 
-This map presents the Solar System as a set of operational zones: the inner system, Terra-Luna traffic, Mars, the Belt, and the first outer settlements around Jupiter and Saturn. It highlights the places most likely to matter in play: Venus's Aphrodite City, the Terra-Luna core, Mars's terraforming frontier, Belt-1, Europa-1, and Titan-1.
+New Shanghai houses ten thousand people when it opens in 2024. By 2090 the space between Earth and Luna is a busy industrial district. Trace a shipment of lunar materials from the extraction fields through the orbital hubs.
 
-### Terra-Luna System, 2090
+```{=html}
+<a class="tb-map" href="assets/terra-luna-system-map.svg"><img src="assets/terra-luna-system-map.svg" alt="Enlarge Terra–Luna map"></a>
+<nav class="tb-tools" aria-label="Map 1 files"><a href="assets/terra-luna-system-map.svg" target="_blank" rel="noopener">Open full size ↗</a><a href="assets/terra-luna-system-map.svg" download>Download SVG</a></nav>
+```
 
-![Terra-Luna System map, 2090](assets/terra-luna-system-map.svg)
+### 02 / Solar System, 2090 {#solar-system}
 
-This cislunar map zooms in on the economic and political center of the early Sol Union. It shows Earth, Luna, orbital hubs, Lagrange points, New Shanghai, Luna-Center, Luna-5, lunar extraction fields, and routine transfer routes.
+Follow the supply lines from the inner planets to Belt-1, Europa-1 and Titan-1. Where would you put a repair yard if your next contract took you all the way to Saturn?
 
-## Frontier: Beyond Sol
+```{=html}
+<a class="tb-map" href="assets/sol-system-map.svg"><img src="assets/sol-system-map.svg" alt="Enlarge Solar System map"></a>
+<nav class="tb-tools" aria-label="Map 2 files"><a href="assets/sol-system-map.svg" target="_blank" rel="noopener">Open full size ↗</a><a href="assets/sol-system-map.svg" download>Download SVG</a></nav>
+```
 
-### Sol Union Stellar Map
+[Interplanetary travel](sol-beyond-earth.html#interplanetary-travel)
 
-![Sol Union stellar map](../frontier_beyond_sol/stellar_map.svg)
+## Frontier: Beyond Sol {#frontier-beyond-sol}
 
-This stellar map covers the age of expansion beyond the Solar System. It frames nearby settled space as a web of stars, routes, and frontier systems where trade, gate access, corporate logistics, and colonial autonomy define most conflicts.
+### 03 / Sol Union {#sol-union}
 
-## Orion: Beyond the Frontier
+A ship can cross a gate in moments. Securing passage may take longer. Pick a destination and identify the systems that stand to gain if traffic moves to another route.
 
-### Orion's Arm Human Space
+```{=html}
+<a class="tb-map" href="../frontier_beyond_sol/stellar_map.svg"><img src="../frontier_beyond_sol/stellar_map.svg" alt="Enlarge Sol Union map"></a>
+<nav class="tb-tools" aria-label="Map 3 files"><a href="../frontier_beyond_sol/stellar_map.svg" target="_blank" rel="noopener">Open full size ↗</a><a href="../frontier_beyond_sol/stellar_map.svg" download>Download SVG</a></nav>
+```
 
-![Orion's Arm human space map](../orion_beyond_the_frontier/orion_map_bw.svg)
+[Interstellar travel](frontier-beyond-sol.html#interstellar-travel)
 
-This black-and-white map shows human space in the far-future Orion era. It emphasizes political geography: core systems, mid-rim holdings, frontier regions, deep-rim hazards, interstellar routes, major polities, independent systems, and external threat zones.
+## Orion: Beyond the Frontier {#orion-beyond-the-frontier}
+
+### 04 / Human space in the Orion Arm {#orion-arm}
+
+Trace a route from the core to the deep rim. At each border, decide whose protection your crew can still count on and which papers it will need at the next port.
+
+```{=html}
+<a class="tb-map" href="../orion_beyond_the_frontier/orion_map_bw.svg"><img src="../orion_beyond_the_frontier/orion_map_bw.svg" alt="Enlarge Orion Arm map"></a>
+<nav class="tb-tools" aria-label="Map 4 files"><a href="../orion_beyond_the_frontier/orion_map_bw.svg" target="_blank" rel="noopener">Open full size ↗</a><a href="../orion_beyond_the_frontier/orion_map_bw.svg" download>Download SVG</a></nav>
+```
+
+[Major stellar polities](orion-beyond-the-frontier.html#major-stellar-polities)
+
+```{=html}
+<dialog class="tb-atlas" aria-label="Map viewer">
+<form method="dialog"><button type="button" aria-label="Zoom out">−</button><button type="button">Fit</button><button type="button" aria-label="Zoom in">+</button><button autofocus>Close ×</button></form>
+<div tabindex="0" aria-label="Scroll to explore the map"><img alt=""></div>
+</dialog>
+<script>
+(() => {
+  const box = document.querySelector('.tb-atlas');
+  if (!box || !box.showModal) return;
+  const pane = box.querySelector('div'), pic = box.querySelector('img');
+  const [minus,fit,plus] = box.querySelectorAll('button');
+  let scale = 1;
+  function zoom(value) {
+    const x = (pane.scrollLeft + pane.clientWidth/2)/pic.offsetWidth;
+    const y = (pane.scrollTop + pane.clientHeight/2)/pic.offsetHeight;
+    scale = Math.min(8,Math.max(1,value));
+    pic.style.width = scale*100 + '%';
+    pic.style.height = scale*100 + '%';
+    pane.scrollLeft = x*pic.offsetWidth - pane.clientWidth/2;
+    pane.scrollTop = y*pic.offsetHeight - pane.clientHeight/2;
+    minus.disabled = scale === 1;
+    plus.disabled = scale === 8;
+  }
+  minus.onclick = () => zoom(scale/2);
+  plus.onclick = () => zoom(scale*2);
+  fit.onclick = () => zoom(1);
+  document.querySelectorAll('.tb-map').forEach(a => {
+    a.onclick = e => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      pic.src = a.href;
+      pic.alt = a.querySelector('img').alt;
+      box.showModal();
+      zoom(1);
+    };
+  });
+})();
+</script>
+```

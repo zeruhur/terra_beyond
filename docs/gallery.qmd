@@ -1,0 +1,89 @@
+---
+pagetitle: "Gallery"
+description: "Eighteen illustrations from Sol, Frontier and Orion."
+page-layout: full
+format:
+  html:
+    toc: false
+    css: ../assets/gallery.css
+format-links: false
+---
+
+```{=html}
+<div class="plates">
+<header><h1>Gallery</h1><p>Three eras of Terra Beyond in eighteen illustrations. Select a plate to see the full image.</p>
+<nav aria-label="Gallery eras"><a href="#sol-beyond-earth">Sol</a><a href="#frontier-beyond-sol">Frontier</a><a href="#orion-beyond-the-frontier">Orion</a></nav></header>
+<section id="sol-beyond-earth">
+<small>01 &nbsp; / &nbsp; 1957–2090</small>
+<h2>Sol: Beyond Earth</h2><p>From the outside, a settlement looks like a wheel. Step inside and the ground curves up to meet the sky.</p>
+<div class="plates-grid">
+<a class="plate" href="../assets/gallery/sol-1.webp"><img loading="lazy" src="../assets/gallery/sol-1.webp" alt="A ring settlement and its central hub against the black of space"><span>01 &nbsp; The Stanford torus<small style="display:block;overflow-wrap:anywhere"> · NASA · AC76-0525</small></span></a>
+<a class="plate" href="../assets/gallery/sol-2.webp"><img loading="lazy" src="../assets/gallery/sol-2.webp" alt="A work platform above the unfinished inner curve of a torus"><span>02 &nbsp; Building the rim<small style="display:block;overflow-wrap:anywhere"> · NASA · AC75-1886</small></span></a>
+<a class="plate" href="../assets/gallery/sol-3.webp"><img loading="lazy" src="../assets/gallery/sol-3.webp" alt="Rows of agricultural modules along the hull of a Bernal sphere"><span>03 &nbsp; The harvest in orbit<small style="display:block;overflow-wrap:anywhere"> · NASA · AC78-0330-4</small></span></a>
+<a class="plate" href="../assets/gallery/sol-4.webp"><img loading="lazy" src="../assets/gallery/sol-4.webp" alt="Two cylindrical settlements with long mirrors and connecting structures"><span>04 &nbsp; A pair of cylinders<small style="display:block;overflow-wrap:anywhere"> · NASA · AC75-1085</small></span></a>
+<a class="plate" href="../assets/gallery/sol-5.webp"><img loading="lazy" src="../assets/gallery/sol-5.webp" alt="Several pairs of orbital cylinders seen from a distance"><span>05 &nbsp; A neighbourhood in space<small style="display:block;overflow-wrap:anywhere"> · NASA · AC75-1921</small></span></a>
+<a class="plate" href="../assets/gallery/sol-6.webp"><img loading="lazy" src="../assets/gallery/sol-6.webp" alt="An illuminated greenhouse beneath the Martian surface near a suited explorer"><span>06 &nbsp; A garden on Mars<small style="display:block;overflow-wrap:anywhere"> · NASA · 135855main_marsconcept-1.jpg</small></span></a>
+</div>
+<a href="sol-beyond-earth.html">Read Sol: Beyond Earth →</a>
+</section>
+<section id="frontier-beyond-sol">
+<small>02 &nbsp; / &nbsp; 2090–2400</small>
+<h2>Frontier: Beyond Sol</h2><p>A new route begins on the bridge. For the crew who fly it, the distance between two stars is measured in watches, shared meals and letters from home.</p>
+<div class="plates-grid">
+<a class="plate" href="../assets/gallery/frontier-1.webp"><img loading="lazy" src="../assets/gallery/frontier-1.webp" alt="A long, heavily plated spacecraft passing over a planet"><span>07 &nbsp; In low orbit</span></a>
+<a class="plate" href="../assets/gallery/frontier-2.webp"><img loading="lazy" src="../assets/gallery/frontier-2.webp" alt="Crew at their consoles under the faceted windows of a ship’s bridge"><span>08 &nbsp; The first watch</span></a>
+<a class="plate" href="../assets/gallery/frontier-3.webp"><img loading="lazy" src="../assets/gallery/frontier-3.webp" alt="A crew in pressure suits waiting in a narrow compartment"><span>09 &nbsp; Before the airlock opens</span></a>
+<a class="plate" href="../assets/gallery/frontier-4.webp"><img loading="lazy" src="../assets/gallery/frontier-4.webp" alt="A crew member reading on a bunk beneath a bank of equipment"><span>10 &nbsp; Off duty</span></a>
+<a class="plate" href="../assets/gallery/frontier-5.webp"><img loading="lazy" src="../assets/gallery/frontier-5.webp" alt="Three suited figures looking out at a planet and scattered rocks"><span>11 &nbsp; Outside the hull</span></a>
+<a class="plate" href="../assets/gallery/frontier-6.webp"><img loading="lazy" src="../assets/gallery/frontier-6.webp" alt="The sunlit limb of a planet with clouds curling over its surface"><span>12 &nbsp; Landfall</span></a>
+</div>
+<a href="frontier-beyond-sol.html">Read Frontier: Beyond Sol →</a>
+</section>
+<section id="orion-beyond-the-frontier">
+<small>03 &nbsp; / &nbsp; 2400–4000</small>
+<h2>Orion: Beyond the Frontier</h2><p>On the concourse, thousands of travellers cross paths every hour. In the chamber above, their governments have yet to agree on who may cross the border.</p>
+<div class="plates-grid">
+<a class="plate" href="../assets/gallery/orion-1.webp"><img loading="lazy" src="../assets/gallery/orion-1.webp" alt="A crowd looking across a busy spaceport beneath two worlds"><span>13 &nbsp; Arrivals</span></a>
+<a class="plate" href="../assets/gallery/orion-2.webp"><img loading="lazy" src="../assets/gallery/orion-2.webp" alt="Travellers on several levels of a crowded station concourse"><span>14 &nbsp; Between departures</span></a>
+<a class="plate" href="../assets/gallery/orion-3.webp"><img loading="lazy" src="../assets/gallery/orion-3.webp" alt="A street market beneath a giant planet and tall branching trees"><span>15 &nbsp; Market day</span></a>
+<a class="plate" href="../assets/gallery/orion-4.webp"><img loading="lazy" src="../assets/gallery/orion-4.webp" alt="Explorers among unfamiliar branching plants on an alien plain"><span>16 &nbsp; Beyond the settlement</span></a>
+<a class="plate" href="../assets/gallery/orion-5.webp"><img loading="lazy" src="../assets/gallery/orion-5.webp" alt="Delegates seated in concentric tiers beneath a planetary vista"><span>17 &nbsp; The assembly</span></a>
+<a class="plate" href="../assets/gallery/orion-6.webp"><img loading="lazy" src="../assets/gallery/orion-6.webp" alt="A small group gathered around an illuminated star map"><span>18 &nbsp; After the session</span></a>
+</div>
+<a href="orion-beyond-the-frontier.html">Read Orion: Beyond the Frontier →</a>
+</section>
+<footer>Sol · NASA concept art &nbsp; / &nbsp; Frontier and Orion · AI-generated illustrations from the game collections. <a href="about.html">Credits</a></footer>
+<dialog aria-label="Gallery viewer"><form method="dialog"><button type="submit" autofocus>Close ×</button></form>
+<img alt=""><div><button type="button" aria-label="Previous image">←</button><span aria-live="polite"></span><button type="button" aria-label="Next image">→</button></div></dialog>
+</div>
+<script>
+(() => {
+  const viewer = document.querySelector('.plates dialog');
+  if (!viewer || !viewer.showModal) return;
+  const items = [...document.querySelectorAll('.plate')];
+  let index = 0;
+  function show(n) {
+    index = (n + items.length) % items.length;
+    const source = items[index].querySelector('img');
+    const image = viewer.querySelector('img');
+    image.src = source.src;
+    image.alt = source.alt;
+    viewer.querySelector('span').textContent = items[index].querySelector('span').textContent;
+    if (!viewer.open) viewer.showModal();
+  }
+  items.forEach((item, i) => item.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    show(i);
+  }));
+  const [prev, next] = viewer.querySelectorAll('div button');
+  prev.onclick = () => show(index - 1);
+  next.onclick = () => show(index + 1);
+  viewer.onkeydown = event => {
+    if (event.key === 'ArrowLeft') show(index - 1);
+    if (event.key === 'ArrowRight') show(index + 1);
+  };
+  viewer.onclick = event => { if (event.target === viewer) viewer.close(); };
+})();
+</script>
+```

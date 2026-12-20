@@ -1,0 +1,26 @@
+name: Check Quarto website
+on:
+  push:
+    branches: ['design/terra-beyond-home']
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - run: quarto render
+      - run: |
+          test -s _site/docs/gallery.html
+          test -s _site/assets/gallery/sol-1.webp
+          test -s _site/docs/sol-beyond-earth.pdf
+          test -s _site/docs/orion-beyond-the-frontier.epub
+      - name: Check desktop and mobile layouts in Chrome
+        run: |
+          python -m pip install playwright
+          python tests/check_site.py
