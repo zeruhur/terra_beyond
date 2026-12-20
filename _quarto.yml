@@ -15,16 +15,16 @@ website:
 
   navbar:
     left:
-      - text: "Home"
-        href: index.html
+      - text: "Games"
+        menu:
+          - text: "Sol: Beyond Earth"
+            href: docs/sol-beyond-earth.html
+          - text: "Frontier: Beyond Sol"
+            href: docs/frontier-beyond-sol.html
+          - text: "Orion: Beyond the Frontier"
+            href: docs/orion-beyond-the-frontier.html
       - text: "Maps"
         href: docs/maps.html
-      - text: "Sol: Beyond Earth"
-        href: docs/sol-beyond-earth.html
-      - text: "Frontier: Beyond Sol"
-        href: docs/frontier-beyond-sol.html
-      - text: "Orion: Beyond the Frontier"
-        href: docs/orion-beyond-the-frontier.html
       - text: "Timeline"
         href: docs/terra_beyond_timeline.html
       - text: "Calendar"
