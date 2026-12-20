@@ -11,25 +11,16 @@ format-links: false
 
 ```{=html}
 <div class="tb">
-  <header class="tb-cover">
-    <div class="tb-orbit" aria-hidden="true"><i></i><b></b></div>
-    <div class="tb-copy">
-      <div class="tb-label">A tabletop RPG anthology &nbsp; / &nbsp; 24XX</div>
-      <h1>Terra<br>Beyond</h1>
-      <p>In 1957, Sputnik starts a space race that never ends.</p>
-      <div>Three games by Roberto Bisceglie. One history of humanity among the stars.</div>
-    </div>
-  </header>
-  <div class="tb-index">
+  <header><h1>TERRA BEYOND</h1><div>In 1957, Sputnik starts a space race that never ends.</div></header><p>Three tabletop RPGs by Roberto Bisceglie &nbsp; / &nbsp; Powered by 24XX</p>
+  <div class="tb-index" id="games">
     <h2>Choose your era</h2>
     <a href="docs/terra_beyond_timeline.html">Full timeline ↗</a>
   </div>
   <div class="tb-grid">
     <article class="tb-era tb-sol">
       <div class="tb-label">01 &nbsp; / &nbsp; 1957–2090</div>
-      <h3><a href="docs/sol-beyond-earth.html">Sol<span>Beyond Earth</span></a></h3>
-      <strong>Industrial survival</strong>
-      <p>Your tug reaches a mining station in the Belt. Six people need a lift home. You have air for four. The station still has power.</p>
+      <h3><a href="docs/sol-beyond-earth.html"><svg class="logo" role="img" aria-label="Sol: Beyond Earth" viewBox="0 0 621 271" preserveAspectRatio="xMinYMid meet" xmlns="http://www.w3.org/2000/svg"><title>Sol: Beyond Earth</title><defs><mask id="mark0" maskUnits="userSpaceOnUse" x="0" y="0" width="621" height="271" style="mask-type:luminance"><image width="621" height="271" href="assets/anthology/sol.png"/></mask></defs><rect width="100%" height="100%" fill="currentColor"/><rect width="100%" height="100%" fill="var(--paper)" mask="url(#mark0)"/></svg><img class="art" alt="Orbital habitats and spacecraft" src="assets/anthology/sol.jpg"></a></h3>
+      <strong>The Age of Settlement</strong><small>Inspired by NASA’s space settlement art of the 1970s</small><p>Look up from a park inside an O’Neill cylinder and you can see the neighbourhood across the sky. Welcome to New Shanghai, home to ten thousand people and built from lunar rock. This is the future the 1970s promised. Your crew gets to build it.</p>
       <a class="tb-open" href="docs/sol-beyond-earth.html">Play Sol <span aria-hidden="true">→</span></a>
       <div class="tb-links">
         <a href="docs/sol-beyond-earth.html#characters">Characters</a>
@@ -39,9 +30,8 @@ format-links: false
     </article>
     <article class="tb-era tb-frontier">
       <div class="tb-label">02 &nbsp; / &nbsp; 2090–2400</div>
-      <h3><a href="docs/frontier-beyond-sol.html">Frontier<span>Beyond Sol</span></a></h3>
-      <strong>Trade & smuggling</strong>
-      <p>The gate at Tau Ceti has doubled its toll. A dockworker offers to clear your freighter if you take her family through on a cargo manifest.</p>
+      <h3><a href="docs/frontier-beyond-sol.html"><svg class="logo" role="img" aria-label="Frontier: Beyond Sol" viewBox="0 0 815 264" preserveAspectRatio="xMinYMid meet" xmlns="http://www.w3.org/2000/svg"><title>Frontier: Beyond Sol</title><defs><mask id="mark1" maskUnits="userSpaceOnUse" x="0" y="0" width="815" height="264" style="mask-type:luminance"><image width="815" height="264" href="assets/anthology/frontier.png"/></mask></defs><rect width="100%" height="100%" fill="currentColor"/><rect width="100%" height="100%" fill="var(--paper)" mask="url(#mark1)"/></svg><img class="art" alt="A spacesuited crew beneath a giant planet" src="assets/anthology/frontier.jpg"></a></h3>
+      <strong>The Age of Expansion</strong><small>Inspired by Stewart Cowley’s <cite>Terran Trade Authority</cite></small><p>Every starship has a history. A survey ship charts a new system. Freighters follow, and soon a settlement has a shipyard of its own. By the time your crew returns, the people who built it want a say in who controls the gate back to Sol.</p>
       <a class="tb-open" href="docs/frontier-beyond-sol.html">Play Frontier <span aria-hidden="true">→</span></a>
       <div class="tb-links">
         <a href="docs/frontier-beyond-sol.html#characters">Characters</a>
@@ -51,9 +41,8 @@ format-links: false
     </article>
     <article class="tb-era tb-orion">
       <div class="tb-label">03 &nbsp; / &nbsp; 2400–4000</div>
-      <h3><a href="docs/orion-beyond-the-frontier.html">Orion<span>Beyond the Frontier</span></a></h3>
-      <strong>First contact</strong>
-      <p>A Precursor ruin answers your hail in the voice of your pilot. She asks you to leave her there. Beside you, the pilot reaches for the radio.</p>
+      <h3><a href="docs/orion-beyond-the-frontier.html"><svg class="logo" role="img" aria-label="Orion: Beyond the Frontier" viewBox="0 0 840 278" preserveAspectRatio="xMinYMid meet" xmlns="http://www.w3.org/2000/svg"><title>Orion: Beyond the Frontier</title><defs><mask id="mark2" maskUnits="userSpaceOnUse" x="0" y="0" width="840" height="278" style="mask-type:luminance"><image width="840" height="278" href="assets/anthology/orion.png"/></mask></defs><rect width="100%" height="100%" fill="currentColor"/><rect width="100%" height="100%" fill="var(--paper)" mask="url(#mark2)"/></svg><img class="art" alt="A ship docked in an orbital yard" src="assets/anthology/orion.jpg"></a></h3>
+      <strong>The Age of Orion</strong><small>Inspired by C. J. Cherryh’s <cite>Alliance–Union</cite></small><p>Nova Terra was the first to grant citizenship to uploaded minds. Centuries later, the civilizations of the Orion Arm still disagree about what it means to be human. Your ship carries an uploaded envoy to a station that refuses to recognize her as a person. Who will negotiate the treaty?</p>
       <a class="tb-open" href="docs/orion-beyond-the-frontier.html">Play Orion <span aria-hidden="true">→</span></a>
       <div class="tb-links">
         <a href="docs/orion-beyond-the-frontier.html#characters">Characters</a>
@@ -65,7 +54,7 @@ format-links: false
   <div class="tb-end">
     <div>
       <h2>First session?</h2>
-      <p>Pick an era and make a crew. Use the opening situation above or roll a job on that era’s mission tables. When someone takes a risk, agree on what could go wrong before rolling.</p>
+      <p>Pick an era and make a crew. Roll a job on that era’s mission tables and decide why your crew takes it. When someone takes a risk, agree on what could go wrong before rolling.</p>
       <div class="tb-links"><a href="docs/sol-beyond-earth.html#how-to-play">Sol rules</a> <a href="docs/frontier-beyond-sol.html#how-to-play">Frontier rules</a> <a href="docs/orion-beyond-the-frontier.html#how-to-play">Orion rules</a></div>
     </div>
     <div>
