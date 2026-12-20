@@ -35,7 +35,7 @@ Each game in this anthology utilizes the **24XX engine**, a rules-light tabletop
 
 * **Game Design & Setting:** © 2023-2026 Roberto Bisceglie.
 * **System Engine:** Powered by the [24XX SRD](https://jasontocci.itch.io/24xx) by Jason Tocci, licensed under [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
-* **Illustrations:** Cover and internal illustrations are released in the public domain by NASA.
+* **Illustrations:** *Sol: Beyond Earth* features NASA concept art. The illustrations in *Frontier: Beyond Sol* and *Orion: Beyond the Frontier* were generated with DALL·E and ChatGPT respectively. [Explore the gallery](gallery.html).
 * **License:** This work is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ---

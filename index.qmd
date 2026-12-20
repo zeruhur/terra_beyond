@@ -60,7 +60,7 @@ format-links: false
     <div>
       <h2>At the table</h2>
       <p>Trace a route from Luna to the outer planets, check who controls the gates or date a ship’s log in Sol Union time.</p>
-      <div class="tb-links"><a href="docs/maps.html">Four maps</a> <a href="docs/sol_union_calendar.html">Union calendar</a> <a href="docs/about.html">About &amp; credits</a></div>
+      <div class="tb-links"><a href="docs/gallery.html">Gallery</a> <a href="docs/maps.html">Four maps</a> <a href="docs/sol_union_calendar.html">Union calendar</a> <a href="docs/about.html">About &amp; credits</a></div>
     </div>
   </div>
 </div>
