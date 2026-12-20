@@ -45,3 +45,16 @@
   .tb-book { font-size:1.06rem; }
   .tb-book h1 { overflow-wrap:anywhere; }
 }
+@media (max-width: 991.98px) {
+  #quarto-content.page-columns { width:100%; max-width:100%; box-sizing:border-box; padding-inline:1rem; }
+  #quarto-content main { min-width:0; width:100%; max-width:100%; margin-inline:auto; overflow-wrap:anywhere; }
+  main :is(img,svg,video) { max-width:100%; }
+  main .table-responsive, main .cell-output-display, main .quarto-figure { max-width:100%; overflow-x:auto; }
+  main table:not(.gt_table) { display:block; max-width:100%; overflow-x:auto; overflow-wrap:normal; }
+  main .plates-grid, main .plate, main .tb, main .tb-end > div { min-width:0; }
+  main .plates-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .navbar-brand { min-width:0; }
+}
+@media (max-width:510px) {
+  main .plates-grid { grid-template-columns:minmax(0,1fr); }
+}

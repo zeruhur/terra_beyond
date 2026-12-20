@@ -14,7 +14,11 @@ def check(page):
         response = page.goto(root + path, wait_until="domcontentloaded")
         assert response.ok, path
         assert page.locator('meta[property="og:image"]').count(), path
-        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), path
+        page.evaluate("document.fonts.ready")
+        bounds = page.evaluate("""() => [...document.querySelectorAll('body *')]
+            .filter(e => e.getBoundingClientRect().right > innerWidth + 2)
+            .slice(0,12).map(e => [e.tagName,e.id,e.className,e.getBoundingClientRect().right])""")
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), (path,page.viewport_size,bounds)
 
     visit('index.html')
     assert page.locator('.tb-era').count() == 3
@@ -26,6 +30,8 @@ def check(page):
     assert page.locator('.tb-event').count() == page.locator('section.level2 li').count() > 0
     page.locator('.tb-tools select').select_option(index=1)
     assert '#era-' in page.url
+    visit('docs/about.html')
+    visit('docs/sol_union_calendar.html')
     visit('docs/gallery.html')
     assert page.locator('.plate').count() == 18
     page.locator('.plate').first.click()

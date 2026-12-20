@@ -48,8 +48,8 @@ body.quarto-dark .tb {
 .tb-end { margin: 3rem 0; grid-template-columns: 1fr 1fr; }
 .tb-frontier p, .tb-orion p { font: 1.15rem/1.42 Georgia, serif; }
 @media (max-width: 780px) {
-  .tb-grid, .tb-end { grid-template-columns: 1fr; gap: 2rem; }
+  .tb-grid, .tb-end { grid-template-columns: minmax(0,1fr); gap: 2rem; }
   .tb header { padding: 2rem 0; }
   .tb h1 { font-size: 11vw; }
-  .tb-era { max-width: 470px; margin: auto; }
+  .tb-era { width: 100%; max-width: 470px; min-width: 0; margin: auto; }
 }
